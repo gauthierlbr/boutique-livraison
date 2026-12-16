@@ -28,3 +28,9 @@ describe('retrait en magasin', () => {
     expect(calculerFraisRetrait()).toBe(0)
   })
 })
+
+describe('seuil de gratuité', () => {
+  it('facture 4,90 € à 49,99 €', () => {
+    expect(calculerFrais(49.99)).toBe(4.9)
+  })
+})
